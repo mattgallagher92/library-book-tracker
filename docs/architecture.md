@@ -42,7 +42,7 @@ Introducing event sourcing in what's an already very unfamiliar stack seems like
 - Self-service teminal service -> loans service: return book command; response indicates operation success.
 - Self-service terminal service -> book inventory service: storage bin emptied onto trolley command.
 - Librarian portal service -> book inventory service: books moved from trolley to shelves command.
-- Librarian portal service -> book inventory service: full inventory location query; response includes location of all inventory.
+- Librarian portal service -> book inventory service: full inventory location query; response includes location of all inventory. TODO: should this just be a direct database query?
 
 ### Asynchronous message passing
 
